@@ -188,3 +188,13 @@ a {
   color: inherit;
   text-decoration: none;
 }
+
+/* Explicit navbar classes */
+.nav-text-white {
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+.nav-text-white:hover {
+  color: rgba(255, 255, 255, 0.7) !important;
+}

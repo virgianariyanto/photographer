@@ -30,10 +30,12 @@ export default function Home() {
             style={{ filter: "brightness(0.95)" }}
           >
             <Image
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbVXcxpIX7NflfzU5r9OeSH84-AkJkiZnSSeFsabwD7bDVLbY0DwwGxKjdZ_mpmm2O28h1BIJPbzbYac2raRP7M8BlpztyZ3ed8fVW0muyQfMCHmeZxzODJ3UJGfIXL6D-LK_oKxnJAaLzmV90sc2MyAUithjt8QnpUmh2qJN3Si_pBg-HGIqD6HKZ2lnDdrWendaNvXebK-XY3QKieW74yk-ED4Yv6vaHUZ5rlodaPrSoNhe6F5Kybg"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbVXcxpIX7NflfzU5r9OeSH84-AkJkiZnSSeFsabwD7bDVLbY0DwwGxKjdZ_mpmm2O28h1BIJPbzbYac2raRP7M8BlpztyZ3ed8fVW0muyQfMCHmeZxzODJ3UJGfIXL6D-LK_oKxnJAaLzmV90sc2MyAUithjt8QnpUmh2qJN3Si_pBg-HGIqD6HKZ2lnDdrWendaNvXebK-XY3QKieW74yk-ED4Yv6vaHUZ5rlodaPrSoNhe6F5Kybg=s4096"
               alt="Przemysław Kruk landscape artwork background"
               fill
               priority
+              quality={100}
+              sizes="100vw"
               className="object-cover"
             />
           </div>

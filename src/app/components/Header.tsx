@@ -25,17 +25,19 @@ export default function Header() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, [isHome]);
 
-  const navBackground = !isHome || scrolled
+  const navBackground = !isHome
     ? "bg-background/95 backdrop-blur-sm border-b border-primary/10 py-4"
+    : scrolled
+    ? "bg-black/10 backdrop-blur-sm py-4"
     : "bg-transparent py-6";
 
-  const textColor = !isHome || scrolled
+  const textColor = !isHome
     ? "text-primary border-primary"
-    : "text-white mix-blend-difference border-white";
+    : "nav-text-white";
 
-  const linkHoverColor = !isHome || scrolled
+  const linkHoverColor = !isHome
     ? "hover:text-primary/70"
-    : "hover:text-primary-fixed";
+    : "";
 
   const activeBorder = (path: string) => {
     return pathname === path ? "border-b pb-1" : "";

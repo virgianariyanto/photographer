@@ -56,10 +56,12 @@ export default function Work() {
           <Link href="/detail" className="block group">
             <div className="image-container overflow-hidden bg-surface-container mb-6 relative w-full aspect-[16/9]">
               <Image
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEgzXExbSp_KxGrOITuVFzf9qinS0uChDseIYBg3N01UJzbjR-g1u8qJX1QXqLFlgC3whWk4Jpoj4HeW7piqBl--lGd5blgRe5vekZ2oQKTClZ6BrvfajZFQEDiXb8tkBo3r8sJIMNmTE5UnksXZUEydEaXHXC3GqwB_gdbvfvEfhiYr0yPtWowtwz1cQepqSdnvyCL3vGy0C6n9QXVs1cmICovrgPOlZhs0TWL2wmE-0DWs8nASHuOg"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEgzXExbSp_KxGrOITuVFzf9qinS0uChDseIYBg3N01UJzbjR-g1u8qJX1QXqLFlgC3whWk4Jpoj4HeW7piqBl--lGd5blgRe5vekZ2oQKTClZ6BrvfajZFQEDiXb8tkBo3r8sJIMNmTE5UnksXZUEydEaXHXC3GqwB_gdbvfvEfhiYr0yPtWowtwz1cQepqSdnvyCL3vGy0C6n9QXVs1cmICovrgPOlZhs0TWL2wmE-0DWs8nASHuOg=s4096"
                 alt="Maramureș region in Romania during springtime"
                 fill
                 priority
+                quality={100}
+                sizes="(max-width: 768px) 100vw, 100vw"
                 className="object-cover"
               />
             </div>
@@ -80,9 +82,11 @@ export default function Work() {
             <Link href="/detail" className="block group">
               <div className="image-container overflow-hidden bg-surface-container mb-6 relative w-full aspect-[4/5]">
                 <Image
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCirZduQ7pl5sdzc3OX0C1du2TGG1LlYKUXNLhLkaf9ylvPNnxN-8rMNMvVPpfErGez-tFA4_aQCL8YAQoMeA1ee65rmNfWWx9RTBkhJcGLfofCDWuMrrKtLnqIhR_Blrr2VVCfbEAvAttjwGGs-jyQC2LlB-ZbIjdXZDM7_PxZnOzzEqnbZ1wpPyvbtWWplbpYcW95ud-9p_whmtGgPeMisz_9R0zAidT454LZuOeLxoGVEr8HN6TDhQ"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCirZduQ7pl5sdzc3OX0C1du2TGG1LlYKUXNLhLkaf9ylvPNnxN-8rMNMvVPpfErGez-tFA4_aQCL8YAQoMeA1ee65rmNfWWx9RTBkhJcGLfofCDWuMrrKtLnqIhR_Blrr2VVCfbEAvAttjwGGs-jyQC2LlB-ZbIjdXZDM7_PxZnOzzEqnbZ1wpPyvbtWWplbpYcW95ud-9p_whmtGgPeMisz_9R0zAidT454LZuOeLxoGVEr8HN6TDhQ=s4096"
                   alt="Migrating wild goose over Biebrza River"
                   fill
+                  quality={100}
+                  sizes="(max-width: 768px) 100vw, 50vw"
                   className="object-cover"
                 />
               </div>
@@ -101,9 +105,11 @@ export default function Work() {
             <Link href="/detail" className="block group">
               <div className="image-container overflow-hidden bg-surface-container mb-6 relative w-full aspect-[3/4]">
                 <Image
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5XwJc1zqFjGHLuPPPYoXT6OBhyqi3DjNkQEwuOxpdjRjs6AAu4mavFPlpJ_s_au7uhJDDXaDxOzEkPHLZKFNLdLxeXyH3TnXOmyJ_rBztxlf7JmCf_wh4AU9MxG7XV5f5DMiTM4HgYsoPZJ-PzBJtLiPIxE4HDB23keRuf-IFJvv9UGeS7kwmnX9YCVKkCAMlwRqEwVHpbt98CYMjHbNcHhI6r01pyTQzbC9kGUiwRU1EbVoz1TWueQ"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5XwJc1zqFjGHLuPPPYoXT6OBhyqi3DjNkQEwuOxpdjRjs6AAu4mavFPlpJ_s_au7uhJDDXaDxOzEkPHLZKFNLdLxeXyH3TnXOmyJ_rBztxlf7JmCf_wh4AU9MxG7XV5f5DMiTM4HgYsoPZJ-PzBJtLiPIxE4HDB23keRuf-IFJvv9UGeS7kwmnX9YCVKkCAMlwRqEwVHpbt98CYMjHbNcHhI6r01pyTQzbC9kGUiwRU1EbVoz1TWueQ=s4096"
                   alt="Medieval castle ruins in autumn, Jura, Poland"
                   fill
+                  quality={100}
+                  sizes="(max-width: 768px) 100vw, 33vw"
                   className="object-cover"
                 />
               </div>
@@ -122,9 +128,11 @@ export default function Work() {
             <Link href="/detail" className="block group">
               <div className="image-container overflow-hidden bg-surface-container mb-6 relative w-full aspect-[21/9]">
                 <Image
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDotciPGblpfwfrZSjfvekq8a1Qse82_eW8M7ho_ByNrtsGtP9wIJbGE7xq1FB4LfImQbWUvf7HU5n6YQeYuKaRJfWyzSglojptVqJUZHH8sQAbsH1AOODXo57opGnTYWz7eGewVJmSL5gyIm5LuDM46srFfkM68iJwsQH4Vph7nr7AiEMqhOhoTn8gXo9D3BSrMb5wN7WGaoy8PMA4PTdup5OWS3sGNBblGrCSDmCLzUeoN_Pf5Lso1g"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDotciPGblpfwfrZSjfvekq8a1Qse82_eW8M7ho_ByNrtsGtP9wIJbGE7xq1FB4LfImQbWUvf7HU5n6YQeYuKaRJfWyzSglojptVqJUZHH8sQAbsH1AOODXo57opGnTYWz7eGewVJmSL5gyIm5LuDM46srFfkM68iJwsQH4Vph7nr7AiEMqhOhoTn8gXo9D3BSrMb5wN7WGaoy8PMA4PTdup5OWS3sGNBblGrCSDmCLzUeoN_Pf5Lso1g=s4096"
                   alt="Lone willow tree in flooded meadow during winter thaw"
                   fill
+                  quality={100}
+                  sizes="(max-width: 768px) 100vw, 80vw"
                   className="object-cover"
                 />
               </div>
@@ -145,9 +153,11 @@ export default function Work() {
           <Link href="/detail" className="block group">
             <div className="image-container overflow-hidden bg-surface-container mb-6 relative w-full aspect-[16/7]">
               <Image
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn9uDUOjZu45d56qEyAf29_DPLqkw-oE1bo_pU_fHCny_5ugwsth3LBk1XX7kCgrqwyW8xyw_dGjV1IirYFhwlTfmYa1ZAjbzrD5pumPJuI2WGrfrrPsGXkgm2YbPBOvbqticM_Kf-Huve1pT0_4RVHKaCsAxwthGy_pxdp5dJzzUVsmoH5LCA0Rux73wTqkElomA_Q2ozjpcuYv94WIp07C5iOZZT0u4AApArIJ6aEHLtgRKQohgoww"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn9uDUOjZu45d56qEyAf29_DPLqkw-oE1bo_pU_fHCny_5ugwsth3LBk1XX7kCgrqwyW8xyw_dGjV1IirYFhwlTfmYa1ZAjbzrD5pumPJuI2WGrfrrPsGXkgm2YbPBOvbqticM_Kf-Huve1pT0_4RVHKaCsAxwthGy_pxdp5dJzzUVsmoH5LCA0Rux73wTqkElomA_Q2ozjpcuYv94WIp07C5iOZZT0u4AApArIJ6aEHLtgRKQohgoww=s4096"
                 alt="High peaks at dusk, Tatra Mountains, Poland"
                 fill
+                quality={100}
+                sizes="(max-width: 768px) 100vw, 100vw"
                 className="object-cover"
               />
             </div>

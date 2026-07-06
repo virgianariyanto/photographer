@@ -63,10 +63,12 @@ export default function Detail() {
         <section className="w-full flex justify-center scroll-fade-in">
           <div className="w-full max-w-7xl px-0 md:px-margin-desktop relative aspect-[16/9]">
             <Image
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq4Oz_8K0ndkrAzWWqxeLvR1wSGnjPh1kG_gJjXH7wdn2Syms48nG7G_r8ia5VKcOZv7gH2jjVb-ZMrr9O6JLBE-NiKJ6p8tUdlJk7UMoM1U-bGuHEZ7yef7DG6XW44DcrZRCNOkMqe16IdAJuPrsZOaoQTSg2cYi3yXPuidFVFuVeq57fcDSyO-YPCjMs2vxeVJVPBKMeMzr2rh5CbDnyZqIQmQDyR35_6IzZtj7TwwRKg6G4XQZXCg"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq4Oz_8K0ndkrAzWWqxeLvR1wSGnjPh1kG_gJjXH7wdn2Syms48nG7G_r8ia5VKcOZv7gH2jjVb-ZMrr9O6JLBE-NiKJ6p8tUdlJk7UMoM1U-bGuHEZ7yef7DG6XW44DcrZRCNOkMqe16IdAJuPrsZOaoQTSg2cYi3yXPuidFVFuVeq57fcDSyO-YPCjMs2vxeVJVPBKMeMzr2rh5CbDnyZqIQmQDyR35_6IzZtj7TwwRKg6G4XQZXCg=s4096"
               alt="Polish hills in late autumn at golden hour"
               fill
               priority
+              quality={100}
+              sizes="(max-width: 768px) 100vw, 100vw"
               className="object-cover"
             />
           </div>
@@ -86,9 +88,11 @@ export default function Detail() {
           <div className="w-full md:w-3/4">
             <div className="relative w-full aspect-[4/5] bg-surface-container mb-6">
               <Image
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_Au-2DLoNuwBprRiIIIEpMP5VcOjJ02bRT8_GsqJfmw9zn99NgB_UNXTb8DzVjNFvrDxqSd1DpXJVnAkq27D-xZK-MlOL1vJsGAXbS84BiRfTcC5z81CNO1AgNv9Tr8R1LM56-c_8H8snfy0JyUbK2nBo6G2xs0BK33iBBY65kpDMOAKUje4Txi7USa6piIUfG9T2tTCEpVeEleN6e5pcktwhFqafEW7oiM0fkiR-94fp27OhI_p8LQ"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_Au-2DLoNuwBprRiIIIEpMP5VcOjJ02bRT8_GsqJfmw9zn99NgB_UNXTb8DzVjNFvrDxqSd1DpXJVnAkq27D-xZK-MlOL1vJsGAXbS84BiRfTcC5z81CNO1AgNv9Tr8R1LM56-c_8H8snfy0JyUbK2nBo6G2xs0BK33iBBY65kpDMOAKUje4Txi7USa6piIUfG9T2tTCEpVeEleN6e5pcktwhFqafEW7oiM0fkiR-94fp27OhI_p8LQ=s4096"
                 alt="Frozen furrow in a Polish field with frost textures"
                 fill
+                quality={100}
+                sizes="(max-width: 768px) 100vw, 75vw"
                 className="object-cover"
               />
             </div>
@@ -103,9 +107,11 @@ export default function Detail() {
           <div className="relative w-full h-[819px] flex items-center justify-center">
             <div className="absolute inset-0 z-0">
               <Image
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQ7PG0tSp4-fFpA3i1LMj9GaLLuqvpW3V68iGAPnzfdraNz4Hl2Yzwft4p_2kbfQ3sIAR1aHbex2OLi-8nZgTf8dfXwrKLaKhSCR3wooHAIDNqzXoePhZJCBxf0wJA5GbGiyuqzNvaCuh1Nq0FUADkNMvsdYNQvJZx9mj92gwNVq_cZmpjof3-frNrlgv9QYccDHbfXBCH8023MWrA7YojBCHn-B9af1OhyIisfOHtOAJ1vDwffgFdEg"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQ7PG0tSp4-fFpA3i1LMj9GaLLuqvpW3V68iGAPnzfdraNz4Hl2Yzwft4p_2kbfQ3sIAR1aHbex2OLi-8nZgTf8dfXwrKLaKhSCR3wooHAIDNqzXoePhZJCBxf0wJA5GbGiyuqzNvaCuh1Nq0FUADkNMvsdYNQvJZx9mj92gwNVq_cZmpjof3-frNrlgv9QYccDHbfXBCH8023MWrA7YojBCHn-B9af1OhyIisfOHtOAJ1vDwffgFdEg=s4096"
                 alt="Dense pine forest in thick morning fog"
                 fill
+                quality={100}
+                sizes="100vw"
                 className="object-cover"
               />
             </div>
@@ -132,9 +138,11 @@ export default function Detail() {
             <div className="md:col-span-7">
               <div className="relative w-full aspect-[3/2] bg-surface-container">
                 <Image
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZEnUy4eNNWVP_xRmgmEPlkNChaW7tPD2PlBKMCebrzckewOaK_UHjwULvO3h8hIWioKrSEWjsj2J32WySszA8BT5_pDsfK27HsU9KoYaXehtYxz4eBxDuwDadI6F3xuPB7l-bYyY4IizsZ8Akuqz8Va4zJi5Mcm3imTKe7ZIarhStQwrl_Jqu7STqJKL6YMqSznDBDSf_PdvrpKgN8KpzAqSE-FGwA6Ovn05UhNKApYIXnel3yLqwVA"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZEnUy4eNNWVP_xRmgmEPlkNChaW7tPD2PlBKMCebrzckewOaK_UHjwULvO3h8hIWioKrSEWjsj2J32WySszA8BT5_pDsfK27HsU9KoYaXehtYxz4eBxDuwDadI6F3xuPB7l-bYyY4IizsZ8Akuqz8Va4zJi5Mcm3imTKe7ZIarhStQwrl_Jqu7STqJKL6YMqSznDBDSf_PdvrpKgN8KpzAqSE-FGwA6Ovn05UhNKApYIXnel3yLqwVA=s4096"
                   alt="Small white chapel on a flat plain under a heavy sky"
                   fill
+                  quality={100}
+                  sizes="(max-width: 768px) 100vw, 60vw"
                   className="object-cover"
                 />
               </div>
@@ -142,9 +150,11 @@ export default function Detail() {
             <div className="md:col-span-5 md:mt-24">
               <div className="relative w-full aspect-[2/3] bg-surface-container">
                 <Image
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCELc_sm8N2p0rsalSv3_QOBdNn1GYamPi6xg3YCiuUGiBh1hsM1wM9mL9omWDQwIifIIhfzoifM_Aq0bPulgKVPL75q1pDvCjTi0ErCinWTH8I-UIgB1Xmk22gObMwQqXonD5GGuiERnj_LAZW4-wkLUfqpiTxZ4sNaRhbTL4RyBH9ixsYHThOB_tu4NNER3kITOsrAqWT8Z_YjfQQNYsK08zTX4OoZgn6nO_9dalELfKQJUBMmKQ7cw"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCELc_sm8N2p0rsalSv3_QOBdNn1GYamPi6xg3YCiuUGiBh1hsM1wM9mL9omWDQwIifIIhfzoifM_Aq0bPulgKVPL75q1pDvCjTi0ErCinWTH8I-UIgB1Xmk22gObMwQqXonD5GGuiERnj_LAZW4-wkLUfqpiTxZ4sNaRhbTL4RyBH9ixsYHThOB_tu4NNER3kITOsrAqWT8Z_YjfQQNYsK08zTX4OoZgn6nO_9dalELfKQJUBMmKQ7cw=s4096"
                   alt="Abstract detail of dried grass with slow shutter blur"
                   fill
+                  quality={100}
+                  sizes="(max-width: 768px) 100vw, 40vw"
                   className="object-cover"
                 />
               </div>
@@ -156,9 +166,11 @@ export default function Detail() {
         <section className="w-full flex justify-center pb-stack-xl scroll-fade-in">
           <div className="w-full max-w-5xl px-margin-mobile md:px-0 relative aspect-[21/9]">
             <Image
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9_6j4lUUyjD6jfFCgJDBrM5ZWSF1Rp0PPEpLeTZfiCsFiclIDyBr__G_DrihJnYWIpDEasw0MuOg5CHCCg9Ye3funZTp0dqQtnux3XgxJGmiaXEBfjsON4Ictvw74Z-y2H4nNyJxFoVdUW-v8AmFoEHiNLs-xb5pjdgs0WC-ujxbbUjBB1FJso88z5k-6dIY0XLZmw99jJM2PY26eF3xjw5wNm1CGlfLpugRFuahWVqv_JW9yCJl2DQ"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9_6j4lUUyjD6jfFCgJDBrM5ZWSF1Rp0PPEpLeTZfiCsFiclIDyBr__G_DrihJnYWIpDEasw0MuOg5CHCCg9Ye3funZTp0dqQtnux3XgxJGmiaXEBfjsON4Ictvw74Z-y2H4nNyJxFoVdUW-v8AmFoEHiNLs-xb5pjdgs0WC-ujxbbUjBB1FJso88z5k-6dIY0XLZmw99jJM2PY26eF3xjw5wNm1CGlfLpugRFuahWVqv_JW9yCJl2DQ=s4096"
               alt="Distant village at twilight with a single warm window light"
               fill
+              quality={100}
+              sizes="(max-width: 768px) 100vw, 100vw"
               className="object-cover"
             />
           </div>
@@ -175,9 +187,11 @@ export default function Detail() {
             </h3>
             <div className="mt-8 overflow-hidden max-w-md mx-auto relative w-80 h-48 bg-surface-container">
               <Image
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHFC84dUKmOtJlxYP3ajLMHjoaN53ddixUmmYQL2YJrENJocFJVVyQcNaOLOEb2iKHj6lUu4XbRVM3dQMaFqsxQvEzLniQmERjDaiTE1N8vuIsZ-J2NcGI2UZNmRpZkIXjfEqs6B_DFjPxZ7U66j0NdBeRhofC42aWlbLuLffsqvnVim3mQ4uyYFKUjdDQLr3tPSACU2cRwy4kc5zS30d9OXrlAJ0oUJAuT4epZN4gIeOSYq8CpyHzqw"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHFC84dUKmOtJlxYP3ajLMHjoaN53ddixUmmYQL2YJrENJocFJVVyQcNaOLOEb2iKHj6lUu4XbRVM3dQMaFqsxQvEzLniQmERjDaiTE1N8vuIsZ-J2NcGI2UZNmRpZkIXjfEqs6B_DFjPxZ7U66j0NdBeRhofC42aWlbLuLffsqvnVim3mQ4uyYFKUjdDQLr3tPSACU2cRwy4kc5zS30d9OXrlAJ0oUJAuT4epZN4gIeOSYq8CpyHzqw=s4096"
                 alt="Teaser image of sea long exposure at dusk"
                 fill
+                quality={100}
+                sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
               />
             </div>
