@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About | Przemysław Kruk</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&amp;family=Playfair+Display:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#1b1c1c",
+                    "inverse-on-surface": "#f2f1ec",
+                    "surface-dim": "#dbdad5",
+                    "tertiary-fixed": "#e0e4d7",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#2a2f27",
+                    "surface-tint": "#5f5e5e",
+                    "secondary-fixed": "#f5e0ba",
+                    "on-background": "#1b1c19",
+                    "error": "#ba1a1a",
+                    "on-primary": "#ffffff",
+                    "on-surface-variant": "#444748",
+                    "primary-container": "#2d2d2d",
+                    "primary": "#181919",
+                    "on-tertiary-container": "#92978b",
+                    "on-primary-container": "#959494",
+                    "surface": "#fbf9f4",
+                    "primary-fixed-dim": "#c8c6c6",
+                    "background": "#fbf9f4",
+                    "on-primary-fixed-variant": "#474747",
+                    "on-tertiary-fixed": "#181d15",
+                    "on-tertiary": "#ffffff",
+                    "outline-variant": "#c4c7c7",
+                    "surface-container-high": "#eae8e3",
+                    "on-tertiary-fixed-variant": "#43483f",
+                    "surface-variant": "#e4e2dd",
+                    "inverse-primary": "#c8c6c6",
+                    "inverse-surface": "#30312e",
+                    "surface-bright": "#fbf9f4",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#f0eee9",
+                    "secondary": "#6c5c3f",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#d8c4a0",
+                    "primary-fixed": "#e4e2e1",
+                    "on-secondary-fixed-variant": "#534529",
+                    "surface-container-highest": "#e4e2dd",
+                    "surface-container-low": "#f5f3ee",
+                    "tertiary-fixed-dim": "#c4c8bc",
+                    "on-secondary-container": "#706143",
+                    "on-surface": "#1b1c19",
+                    "tertiary": "#161a13",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed": "#241a03",
+                    "outline": "#747878",
+                    "secondary-container": "#f3ddb7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-xl": "120px",
+                    "stack-lg": "64px",
+                    "margin-mobile": "24px",
+                    "margin-desktop": "80px",
+                    "gutter": "32px",
+                    "stack-md": "32px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Inter"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "caption": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "500"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "300"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "body-md": ["15px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "caption": ["13px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "300"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 1.25rem;
+        }
+        body {
+            background-color: #fbf9f4; /* background color from config */
+            -webkit-font-smoothing: antialiased;
+        }
+        .fade-in {
+            animation: fadeIn 1.2s cubic-bezier(0.33, 1, 0.68, 1) forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- Top Navigation Bar -->
+<header class="w-full top-0 sticky bg-background dark:bg-surface-container-lowest border-b border-primary/10 dark:border-on-primary-fixed/10 z-50">
+<nav class="flex justify-between items-center w-full px-margin-desktop py-stack-md max-w-full">
+<a class="font-headline-md text-headline-md tracking-tight text-primary dark:text-on-primary-fixed cursor-pointer" href="#">
+                Przemysław Kruk
+            </a>
+<div class="hidden md:flex gap-gutter">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-on-primary-fixed transition-colors duration-300" href="#">Work</a>
+<a class="font-label-caps text-label-caps text-primary dark:text-on-primary-fixed border-b border-primary dark:border-on-primary-fixed pb-1" href="#">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-on-primary-fixed transition-colors duration-300" href="#">Contact</a>
+</div>
+<!-- Mobile Toggle -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main class="max-w-full px-margin-desktop mt-stack-xl">
+<!-- About Section: Asymmetric Editorial Layout -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start mb-stack-xl">
+<!-- Left Side: Minimalist Portrait -->
+<div class="md:col-span-5 fade-in" style="animation-delay: 0.2s;">
+<div class="relative group">
+<img class="w-full aspect-[3/4] object-cover grayscale brightness-95 contrast-105" data-alt="A moody, high-contrast black and white portrait of a male photographer in his late 30s. He is looking slightly away from the camera with a calm, intellectual expression. The lighting is soft but directional, casting gentle shadows that emphasize his features. The background is a stark, clean gallery wall, maintaining a sophisticated minimalist aesthetic consistent with fine art monographs." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQyrbodWDSjp2-OY9kamRUQMG6yQ9S63qoQV7KGhjDYoOx1Rh1LVBfeQIM4qzcK5Iad8dInKKU7X5sy2exbAfuVzmrth607ajjyO3nTIcSaRvQgvswZp5r9ILzNSs3ztCHd6gCsxZ_xiNVCcqzssMTepcKX8Ez3mQogmwosaBXBu0fJ2YE1ae_gNcbFcTn9XwS8ZvhqsJ4gcYG-1jpKAKuUaRxUYc20uuPy0bSJI31OGXAyh3U8GNoHA"/>
+<div class="mt-4">
+<p class="font-label-caps text-label-caps text-outline uppercase">Landscape Photographer · Artist</p>
+</div>
+</div>
+</div>
+<!-- Right Side: Bio & Philosophy -->
+<div class="md:col-span-6 md:col-start-7 mt-stack-md md:mt-0 fade-in" style="animation-delay: 0.4s;">
+<h1 class="font-display-lg text-display-lg text-primary mb-8">Capturing the <span class="italic">Silent Dialogue</span> of Earth.</h1>
+<div class="space-y-6 max-w-xl">
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Based in the heart of Europe, Przemysław Kruk is a landscape photographer whose work explores the profound stillness found at the edge of the world. His practice is a continuous meditation on light, time, and the human presence within the vastness of nature.
+                    </p>
+<div class="w-12 h-px bg-primary/20 my-8"></div>
+<h2 class="font-label-caps text-label-caps text-primary mb-4">The Philosophy</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        Przemysław's philosophy, "Man in the Landscape," does not always require a physical figure. Instead, it captures the psychological footprint we leave behind—the sense of solitude that invites a viewer to inhabit the frame. He seeks the "quiet light" found during the fringes of the day, where shadows stretch and the landscape breathes.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        Every photograph is treated as an editorial narrative, a singular moment of harmony where the chaos of the natural world settles into a deliberate composition. His work has been featured in international monographs and exhibited in galleries that celebrate the intersection of photography and fine art.
+                    </p>
+</div>
+<!-- Contact & Socials Integrated into Bio Area -->
+<div class="mt-16 pt-8 border-t border-primary/5">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+<div>
+<h3 class="font-label-caps text-label-caps text-primary mb-4">Inquiries</h3>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors underline underline-offset-4 decoration-primary/20" href="mailto:hello@przemyslawkruk.com">hello@przemyslawkruk.com</a>
+</div>
+<div>
+<h3 class="font-label-caps text-label-caps text-primary mb-4">Connect</h3>
+<div class="flex gap-6">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Facebook</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Foundation</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Recognition/Exhibition List Section -->
+<section class="mt-stack-xl mb-stack-xl fade-in" style="animation-delay: 0.6s;">
+<div class="border-t border-primary/10 pt-stack-md">
+<h2 class="font-label-caps text-label-caps text-primary mb-12">Selected Recognition</h2>
+<div class="divide-y divide-primary/5">
+<div class="py-6 flex flex-col md:flex-row justify-between items-baseline gap-4">
+<span class="font-body-lg text-body-lg text-primary italic">The Solitude Series</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Solo Exhibition · Warsaw 2023</span>
+</div>
+<div class="py-6 flex flex-col md:flex-row justify-between items-baseline gap-4">
+<span class="font-body-lg text-body-lg text-primary italic">International Landscape Awards</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Gold Medalist · Fine Art 2022</span>
+</div>
+<div class="py-6 flex flex-col md:flex-row justify-between items-baseline gap-4">
+<span class="font-body-lg text-body-lg text-primary italic">Light &amp; Shadow Monograph</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Published by Aperture Press 2021</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Minimal Atmospheric Visual Element -->
+<section class="w-full h-96 relative overflow-hidden bg-surface-variant mb-stack-xl">
+
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<p class="font-display-lg text-display-lg text-primary/10 tracking-widest uppercase">Solitude</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-stack-xl bg-background dark:bg-surface-container-lowest border-t border-primary/10 dark:border-on-primary-fixed/10">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-desktop py-stack-lg gap-gutter">
+<div class="flex flex-col gap-2 items-center md:items-start">
+<span class="font-label-caps text-label-caps text-primary">Przemysław Kruk</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant opacity-60">© 2024 Przemysław Kruk. All rights reserved.</span>
+</div>
+<div class="flex gap-gutter">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Instagram</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Facebook</a>
+<a class="font-label-caps text-label-caps text-primary font-bold" href="#">Contact</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple intersection observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body></html>

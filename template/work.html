@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Przemysław Kruk | Portfolio</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Playfair Display for headlines, Inter for body/labels -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Playfair+Display:ital,wght@0,300;0,400;1,300&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#1b1c1c",
+                    "inverse-on-surface": "#f2f1ec",
+                    "surface-dim": "#dbdad5",
+                    "tertiary-fixed": "#e0e4d7",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#2a2f27",
+                    "surface-tint": "#5f5e5e",
+                    "secondary-fixed": "#f5e0ba",
+                    "on-background": "#1b1c19",
+                    "error": "#ba1a1a",
+                    "on-primary": "#ffffff",
+                    "on-surface-variant": "#444748",
+                    "primary-container": "#2d2d2d",
+                    "primary": "#181919",
+                    "on-tertiary-container": "#92978b",
+                    "on-primary-container": "#959494",
+                    "surface": "#fbf9f4",
+                    "primary-fixed-dim": "#c8c6c6",
+                    "background": "#fbf9f4",
+                    "on-primary-fixed-variant": "#474747",
+                    "on-tertiary-fixed": "#181d15",
+                    "on-tertiary": "#ffffff",
+                    "outline-variant": "#c4c7c7",
+                    "surface-container-high": "#eae8e3",
+                    "on-tertiary-fixed-variant": "#43483f",
+                    "surface-variant": "#e4e2dd",
+                    "inverse-primary": "#c8c6c6",
+                    "inverse-surface": "#30312e",
+                    "surface-bright": "#fbf9f4",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#f0eee9",
+                    "secondary": "#6c5c3f",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#d8c4a0",
+                    "primary-fixed": "#e4e2e1",
+                    "on-secondary-fixed-variant": "#534529",
+                    "surface-container-highest": "#e4e2dd",
+                    "surface-container-low": "#f5f3ee",
+                    "tertiary-fixed-dim": "#c4c8bc",
+                    "on-secondary-container": "#706143",
+                    "on-surface": "#1b1c19",
+                    "tertiary": "#161a13",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed": "#241a03",
+                    "outline": "#747878",
+                    "secondary-container": "#f3ddb7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-xl": "120px",
+                    "stack-lg": "64px",
+                    "margin-mobile": "24px",
+                    "margin-desktop": "80px",
+                    "gutter": "32px",
+                    "stack-md": "32px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Inter"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "caption": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "500"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "300"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "body-md": ["15px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "caption": ["13px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "300"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .image-container:hover img {
+            transform: scale(1.02);
+        }
+        .image-container img {
+            transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="w-full top-0 sticky z-50 bg-background/95 backdrop-blur-sm border-b border-primary/10 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-stack-md max-w-full">
+<div class="font-headline-md text-headline-md tracking-tight text-primary">Przemysław Kruk</div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1 cursor-pointer transition-all" href="#">Work</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300 cursor-pointer" href="#">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300 cursor-pointer" href="#">Contact</a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+<!-- Hero / Introduction -->
+<header class="px-margin-mobile md:px-margin-desktop mt-stack-lg mb-stack-xl max-w-screen-2xl mx-auto">
+<div class="max-w-3xl">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-stack-md">Landscapes of the quiet soul.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">A collection of moments captured in the silence of nature, where light defines the geography of emotion.</p>
+</div>
+</header>
+<!-- Portfolio Grid -->
+<main class="px-margin-mobile md:px-margin-desktop space-y-stack-xl max-w-screen-2xl mx-auto">
+<!-- Large Single Column Feature -->
+<section class="w-full">
+<div class="image-container overflow-hidden bg-surface-container mb-6">
+<img class="w-full h-auto object-cover aspect-[16/9]" data-alt="A breathtaking landscape photograph of the Maramureș region in Romania during springtime. Rolling green hills are dotted with traditional wooden haystacks and small clusters of blossoming fruit trees. Soft morning mist clings to the valleys, illuminated by gentle, diffused sunlight. The composition is clean and minimalist, emphasizing the serene, rural atmosphere with a high-key, airy color palette and natural textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEgzXExbSp_KxGrOITuVFzf9qinS0uChDseIYBg3N01UJzbjR-g1u8qJX1QXqLFlgC3whWk4Jpoj4HeW7piqBl--lGd5blgRe5vekZ2oQKTClZ6BrvfajZFQEDiXb8tkBo3r8sJIMNmTE5UnksXZUEydEaXHXC3GqwB_gdbvfvEfhiYr0yPtWowtwz1cQepqSdnvyCL3vGy0C6n9QXVs1cmICovrgPOlZhs0TWL2wmE-0DWs8nASHuOg"/>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-primary">Spring time. Maramureș. Romania</span>
+<span class="font-caption text-caption text-on-surface-variant italic">Series: Rural Rhythms, 2023</span>
+</div>
+</section>
+<!-- Alternating Two Column -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-y-stack-lg md:gap-x-gutter">
+<div class="md:col-start-1 md:col-span-7">
+<div class="image-container overflow-hidden bg-surface-container mb-6">
+<img class="w-full h-auto object-cover aspect-[4/5]" data-alt="A cinematic black and white photograph of a lone wild goose migrating over the Biebrza River in Poland. The bird is captured in sharp detail against a vast, textured sky filled with soft, dramatic clouds. The river below reflects the dark, brooding light of a late autumn evening. The mood is quiet, intellectual, and evocative, focusing on the solitary journey and the expansive landscape." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCirZduQ7pl5sdzc3OX0C1du2TGG1LlYKUXNLhLkaf9ylvPNnxN-8rMNMvVPpfErGez-tFA4_aQCL8YAQoMeA1ee65rmNfWWx9RTBkhJcGLfofCDWuMrrKtLnqIhR_Blrr2VVCfbEAvAttjwGGs-jyQC2LlB-ZbIjdXZDM7_PxZnOzzEqnbZ1wpPyvbtWWplbpYcW95ud-9p_whmtGgPeMisz_9R0zAidT454LZuOeLxoGVEr8HN6TDhQ"/>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-primary">Migrating wild goose. River Biebrza. Poland</span>
+<span class="font-caption text-caption text-on-surface-variant">Naturalist Observation #14</span>
+</div>
+</div>
+<div class="md:col-start-9 md:col-span-4 self-end">
+<div class="image-container overflow-hidden bg-surface-container mb-6">
+<img class="w-full h-auto object-cover aspect-[3/4]" data-alt="An editorial style landscape photograph of a medieval limestone castle ruins perched atop a jagged hill in the Jura region of Poland. The scene is enveloped in the rich, warm oranges and deep reds of peak autumn foliage. A soft, hazy light filters through the trees, creating a painterly effect. The composition uses negative space to highlight the architectural silhouette against the misty horizon." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5XwJc1zqFjGHLuPPPYoXT6OBhyqi3DjNkQEwuOxpdjRjs6AAu4mavFPlpJ_s_au7uhJDDXaDxOzEkPHLZKFNLdLxeXyH3TnXOmyJ_rBztxlf7JmCf_wh4AU9MxG7XV5f5DMiTM4HgYsoPZJ-PzBJtLiPIxE4HDB23keRuf-IFJvv9UGeS7kwmnX9YCVKkCAMlwRqEwVHpbt98CYMjHbNcHhI6r01pyTQzbC9kGUiwRU1EbVoz1TWueQ"/>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-primary">Medieval castles. Autumn. Jura. Poland</span>
+</div>
+</div>
+</section>
+<!-- Offset Grid Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-y-stack-lg">
+<div class="md:col-start-2 md:col-span-10">
+<div class="image-container overflow-hidden bg-surface-container mb-6">
+<img class="w-full h-auto object-cover aspect-[21/9]" data-alt="A minimalist landscape photograph showcasing a lone willow tree standing in a flooded meadow during the winter thaw in Poland. The water creates a perfect mirror reflection of the tree's intricate, bare branches. The color palette is restricted to cool blues, muted greys, and crisp whites. The image exudes a sense of absolute stillness and quiet contemplation, styled like a gallery monograph print." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDotciPGblpfwfrZSjfvekq8a1Qse82_eW8M7ho_ByNrtsGtP9wIJbGE7xq1FB4LfImQbWUvf7HU5n6YQeYuKaRJfWyzSglojptVqJUZHH8sQAbsH1AOODXo57opGnTYWz7eGewVJmSL5gyIm5LuDM46srFfkM68iJwsQH4Vph7nr7AiEMqhOhoTn8gXo9D3BSrMb5wN7WGaoy8PMA4PTdup5OWS3sGNBblGrCSDmCLzUeoN_Pf5Lso1g"/>
+</div>
+<div class="flex justify-between items-start">
+<span class="font-label-caps text-label-caps text-primary uppercase">The Silent Mirror. Winter Thaw. Poland</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">PL_2022_09</span>
+</div>
+</div>
+</section>
+<!-- Final Single Large -->
+<section class="w-full">
+<div class="image-container overflow-hidden bg-surface-container mb-6">
+<img class="w-full h-auto object-cover aspect-[16/7]" data-alt="A high-contrast landscape photograph of the Tatra Mountains at dusk. The jagged granite peaks are silhouetted against a deep indigo sky, with the last traces of golden light catching the very tips of the summits. Deep shadows fill the valleys, creating a sense of immense scale and profound solitude. The lighting is dramatic yet restrained, focusing on the raw geometry of the mountain range in a sophisticated black-and-white aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn9uDUOjZu45d56qEyAf29_DPLqkw-oE1bo_pU_fHCny_5ugwsth3LBk1XX7kCgrqwyW8xyw_dGjV1IirYFhwlTfmYa1ZAjbzrD5pumPJuI2WGrfrrPsGXkgm2YbPBOvbqticM_Kf-Huve1pT0_4RVHKaCsAxwthGy_pxdp5dJzzUVsmoH5LCA0Rux73wTqkElomA_Q2ozjpcuYv94WIp07C5iOZZT0u4AApArIJ6aEHLtgRKQohgoww"/>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-primary">High Peaks at Dusk. Tatra Mountains. Poland</span>
+<span class="font-caption text-caption text-on-surface-variant">From the series 'Monoliths'</span>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-stack-xl border-t border-primary/10 flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-stack-lg gap-gutter max-w-full">
+<div class="flex flex-col gap-2">
+<div class="font-label-caps text-label-caps text-primary">Przemysław Kruk</div>
+<div class="font-body-md text-body-md text-on-surface-variant">© 2024 Przemysław Kruk. All rights reserved.</div>
+</div>
+<div class="flex gap-gutter">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Instagram</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Facebook</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Contact</a>
+</div>
+</footer>
+<!-- Simple Scroll Fade Interaction -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-8');
+                    }
+                });
+            }, observerOptions);
+
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                section.classList.add('transition-all', 'duration-1000', 'ease-out', 'opacity-0', 'translate-y-8');
+                observer.observe(section);
+            });
+        });
+    </script>
+</body></html>
